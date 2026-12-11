@@ -1,3 +1,5 @@
+![Bannière WAROME](warome-banner.png)
+
 👋 Hello, moi c’est WAROME !
 
 💻 Développeur Web Full Stack | Passionné de cybersécurité
