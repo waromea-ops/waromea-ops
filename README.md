@@ -1,16 +1,26 @@
-## Hi there 👋
+👋 Hello, moi c’est WAROME !
 
-<!--
-**waromea-ops/waromea-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Développeur Web Full Stack | Passionné de cybersécurité
 
-Here are some ideas to get you started:
+Je suis développeur web Full Stack, passionné par la création de sites web modernes, d’applications performantes et de solutions numériques sécurisées.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Mes compétences
+
+* Frontend : HTML5, CSS3, JavaScript
+* Backend : Node.js, Express.js
+* Base de données : PostgreSQL
+* Outils : Git, GitHub, VS Code
+* Autres : Responsive Design, API REST, fondamentaux de la cybersécurité
+
+🌐 Mes projets
+
+* Mon portfolio
+* Mon GitHub
+
+📫 Me contacter
+
+* Email : Waromea@gmail.com
+
+⸻
+
+Construisons quelque chose de remarquable. 🚀
